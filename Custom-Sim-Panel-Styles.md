@@ -27,13 +27,13 @@ An example of a style indicator, with the white background style:
 ![](https://i.imgur.com/rdbYyVy.png)
 
 ### Dark Grey (code "bdg")
-![](https://i.imgur.com/J8VW3Eh.png)
+![](https://i.imgur.com/8JAWYnO.png)
 
 ### Red (code "br")
-![](https://i.imgur.com/kTwbn5u.png)
+![](https://i.imgur.com/StY4aXm.png)
 
 ### White (code "bw")
-![](https://i.imgur.com/SCNTa36.png)
+![](https://i.imgur.com/fQbsEAn.png)
 
 ### White (code "bpr")
-![](https://i.imgur.com/tuV7jjX.png)
+![](https://i.imgur.com/epf554A.png)
