@@ -35,5 +35,5 @@ An example of a style indicator, with the white background style:
 ### White (code "bw")
 ![](https://i.imgur.com/fQbsEAn.png)
 
-### White (code "bpr")
+### Purple (code "bpr")
 ![](https://i.imgur.com/epf554A.png)
