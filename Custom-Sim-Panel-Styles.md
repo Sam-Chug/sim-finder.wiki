@@ -1,39 +1,50 @@
-# Sim Finder Panel Styles
+# Sim Finder Panel Styles (Updated for v0.2.1a)
 
-**Change the visual style of your sim's panel by writing some simple style indicators in your sim's bio.**
+**Change the visual style of your sim's panel by writing some simple style indicators in your sim bio.**
+**These codes will work with both your sim, and your lot, as long as you write the code in the bio of said sim or lot.**
 ---
-To begin the style indicator, type "**sifi:**" followed by one of these codes:
+To begin the style indicator, type "**sifi:**" OR "**sf:**".
+You can then choose a set of codes that will define the custom styles your bio will have in the Sim Finder.
 
-- "**bp**" - Pink background
-- "**bsg**" - Seagreen background
-- "**bdg**" - Dark grey background
-- "**br**" - Red background
-- "**bw**" - White background
-- "**bpr**" - Purple background
+Your bio is split into three customizable elements. Each element has an associated letter, and is followed by a color code of your choosing.
 
-You may only choose **one** style at a time, any additional ones will be ignored.
+The three elements in your bio that can be customized, along with their associated letter are as follows:
+- "**b**" - The panel container for your sim or lot
+- "**l**" - The label plate (that's a lowercase 'L')
+- "**i**" - The information and bio
+
+There are currently six color schemes to choose for you bio's elements, each with their own color code. These codes will follow the letter assigned to the element.
+The color codes are as follows:
+- "**p**" - Pink
+- "**sg**" - Sea Green
+- "**dg**" - Dark Grey
+- "**r**" - Red
+- "**w**" - White
+- "**pr**" - Purple
+
+To add a separation between the specified style for two elements, write a single comma with no spaces between the two codes.
+The order and length of the sequence you type is unlimited, but only the last code for each element will be used as the color for your bio.
 
 To end the style indicator, type one last "**:**" at the end of the sequence.
 
-An example of a style indicator, with the white background style:
+Here is an example of a custom style set, with all available elements set to the color pink:
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/style-breakdown.png?raw=true)
 
-![](https://i.imgur.com/YrIDVJq.png)
+## Style Examples
+### Pink
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/p-example.png?raw=true)
 
-## Current Backgrounds
-### Pink (code "bp")
-![](https://i.imgur.com/QWx7tpe.png)
+### Sea Green
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/sg-example.png?raw=true)
 
-### Sea Green (code "bsg")
-![](https://i.imgur.com/rdbYyVy.png)
+### Dark Grey
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/dg-example.png?raw=true)
 
-### Dark Grey (code "bdg")
-![](https://i.imgur.com/8JAWYnO.png)
+### Red
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/r-example.png?raw=true)
 
-### Red (code "br")
-![](https://i.imgur.com/StY4aXm.png)
+### White
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/w-example.png?raw=true)
 
-### White (code "bw")
-![](https://i.imgur.com/fQbsEAn.png)
-
-### Purple (code "bpr")
-![](https://i.imgur.com/epf554A.png)
+### Purple
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/pr-example.png?raw=true)
