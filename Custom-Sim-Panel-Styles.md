@@ -1,4 +1,4 @@
-# Sim Finder Panel Styles (Updated for v0.2.1a)
+# Sim Finder Panel Styles (Updated for v0.2.2a)
 
 **Change the visual style of your sim's panel by writing some simple style indicators in your sim bio.**
 **These codes will work with both your sim, and your lot, as long as you write the code in the bio of said sim or lot.**
@@ -15,12 +15,18 @@ The three elements in your bio that can be customized, along with their associat
 
 There are currently six color schemes to choose for you bio's elements, each with their own color code. These codes will follow the letter assigned to the element.
 The color codes are as follows:
-- "**p**" - Pink
-- "**sg**" - Sea Green
-- "**dg**" - Dark Grey
+- "**m**" - Maroon
 - "**r**" - Red
-- "**w**" - White
+- "**o**" - Orange
+- "**y**" - Yellow
+- "**sg**" - Sea Green
+- "**g**" - Green
+- "**nb**" - Navy Blue
 - "**pr**" - Purple
+- "**p**" - Pink
+- "**w**" - White
+- "**s**" - Silver
+- "**dg**" - Dark Grey
 
 To add a separation between the specified style for two elements, write a single comma with no spaces between the two codes.
 The order and length of the sequence you type is unlimited, but only the last code for each element will be used as the color for your bio.
@@ -31,20 +37,38 @@ Here is an example of a custom style set, with all available elements set to the
 ![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/style-breakdown.png?raw=true)
 
 ## Style Examples
-### Pink
-![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/p-example.png?raw=true)
-
-### Sea Green
-![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/sg-example.png?raw=true)
-
-### Dark Grey
-![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/dg-example.png?raw=true)
+### Maroon
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/m-example.png?raw=true)
 
 ### Red
 ![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/r-example.png?raw=true)
 
-### White
-![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/w-example.png?raw=true)
+### Orange
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/o-example.png?raw=true)
+
+### Yellow
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/y-example.png?raw=true)
+
+### Sea Green
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/sg-example.png?raw=true)
+
+### Green
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/g-example.png?raw=true)
+
+### Navy Blue
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/nb-example.png?raw=true)
 
 ### Purple
 ![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/pr-example.png?raw=true)
+
+### Pink
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/p-example.png?raw=true)
+
+### White
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/w-example.png?raw=true)
+
+### Silver
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/s-example.png?raw=true)
+
+### Dark Grey
+![](https://github.com/Sam-Chug/sim-finder/blob/develop/images/wiki/dg-example.png?raw=true)
